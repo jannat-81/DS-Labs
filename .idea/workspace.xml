@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="6844163c-1ff2-4f31-9c46-2ec68edc4103" name="Changes" comment="v1" />
+    <list default="true" id="6844163c-1ff2-4f31-9c46-2ec68edc4103" name="Changes" comment="v1">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,12 +25,12 @@
     &quot;assignee&quot;: &quot;MalakAbdullah-eng&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/MalakAbdullah-eng/DS-Labs.git&quot;,
-    &quot;accountId&quot;: &quot;42581fe5-1041-4760-bd6c-d667f309818b&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jannat-81/DS-Labs.git",
+    "accountId": "a591f1e6-359e-4e99-b453-d81f811c338b"
   }
-}</component>
+}]]></component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
